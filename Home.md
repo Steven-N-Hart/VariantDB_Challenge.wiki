@@ -11,7 +11,7 @@ Thank you for your interest in this project! This is how we think this project w
 5.  Import files into database
 6.  Perform the following query:
   - for samples that are not in the cryptic relatedness file - except for the ASW samples that are not siblings
-  - show all the heterozygous variants (GT=0/1) where
+  - find all the heterozygous variants (GT=0/1) where
   - the alternate allele depth (the 2nd number in AD field) > 30 and 
   - the genotype quality (GQ) is > than 30
   - count the number of variants that occur in each population
