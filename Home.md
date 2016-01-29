@@ -7,7 +7,7 @@ Thank you for your interest in this project! This is how we think this project w
 2.  Download the [PED file]( ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/release/20110521/README.sample_cryptic_relations) that lists samples with cryptic relatedness.
 3.  Download the [population description file](ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/release/20110521/phase1_integrated_calls.20101123.ALL.panel)
   - Note: the populations we are looking for on the later query are in column 3, e.g. CEU, AFR, ASN, etc.
-4.  Transform the VCF and *tsv files into formas that can be loaded into your database.
+4.  Transform the VCF and *tsv files into formats that can be loaded into your database.
 5.  Import files into database
 6.  Perform the following query:
   - for samples that are not in the cryptic relatedness file - except for the ASW samples that are not siblings
