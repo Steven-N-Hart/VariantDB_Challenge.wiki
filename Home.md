@@ -1,10 +1,11 @@
 #Welcome to the VariantDB_Challenge wiki!
 
 Thank you for your interest in this project! This is how we think this project will work.
-
+Before you begin, please ensure you have read the [Rules document](https://github.com/Steven-N-Hart/VariantDB_Challenge/wiki/Rules).
 ## Challenge #1. The multiple source integration problem
 The crux of this problem is that multiple pieces of metadata are often required to interpret the genomic data.  In database-speak, this is the equivalent of using `JOINS` on multiple data sets.  Using `JOINS` is a critical element, since it it unfeasible to replicate all the data into the same collection/table due to the large sizes and amounts of data that is required.  This challenge is to figure out the most efficient query structure and data storage architecture to address the computationally expensive `JOIN` problem in the context of biological discovery.
 
+### Process
 1.  Download the [1000 Genomes VCF](ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/release/20110521/ALL.wgs.phase1_release_v3.20101123.snps_indels_sv.sites.vcf.gz).  If you haven't seen a VCF file before, the specification can be found [here](https://samtools.github.io/hts-specs/VCFv4.2.pdf).
 2.  Download the [cryptic relatedness file]( ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/release/20110521/README.sample_cryptic_relations).  The sample names are in the 2nd and 3rd columns.
 3.  Download the [population description file](ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/release/20110521/phase1_integrated_calls.20101123.ALL.panel)
@@ -20,6 +21,12 @@ The crux of this problem is that multiple pieces of metadata are often required 
   - For each population, provide the number of variants remaining
 7.  Once you decide on what your best query/db structure, submit a pull request and we'll post your results.
 
-
-## Additional Notes
+### Additional Notes
 * Don't commit the data files, we don't want to blow up GitHub. :smiling_imp: 
+
+## Challenge #2. The cost projection problem.
+Now that we evaluated the performance on a relatively small data set, the next logical question is to project the cost of such database design.  For example, it may be possible to have a very fast solution on this limited dataset but would not be sustainable for larger projects.  These 2500 samples are only a drop in the bucket in the grand scheme of genomics.  Therefore, this next challenge is of utmost practical importance.  
+
+> Given your schema design, how much total space and memory does it currently use?
+
+We want to project how much storage and memory that would be required if we increase the sample size 10-fold, 100-fold, and 1000-fold.  From this, we can extrapolate expected costs as sample sizes increase.  
