@@ -17,7 +17,8 @@ The crux of this problem is that multiple pieces of metadata are often required 
   - find all the heterozygous variants (`GT=0/1`) in the VCF where
   - the alternate allele depth (the 2nd number in `AD` field) > 30 and 
   - the genotype quality (`GQ`) is > than 30 and 
-  - SAVANT_IMPACT=HIGH or SAVANT_IMPACT=MODERATE but
+  - the `ExAC.Info.AF` annotation value is < `0.1` or not labeled at all and
+  - `SAVANT_IMPACT=HIGH` _**or**_ `SAVANT_IMPACT=MODERATE` but
   - exclude the samples from the cryptic-relatedness file - except for the `Siblings` from the `ASW` population
   - For each population, provide the number of variants remaining
 7.  Once you decide on what your best query/db structure, submit a pull request and we'll post your results.
