@@ -25,6 +25,7 @@ The crux of this problem is that multiple pieces of metadata are often required 
 
 ### Additional Notes
 * Don't commit the data files, we don't want to blow up GitHub. :smiling_imp: 
+* Don't just think about this single challenge question when you design your solution.  Part of the difficulty in building this type of system is that you don't know what all the use cases/queries are _a priori_.
 
 ## Challenge #2. The cost projection problem.
 Now that we evaluated the performance on a relatively small data set, the next logical question is to project the cost of such database design.  For example, it may be possible to have a very fast solution on this limited dataset but would not be sustainable for larger projects.  These 2500 samples are only a drop in the bucket in the grand scheme of genomics.  Therefore, this next challenge is of utmost practical importance.  
@@ -33,4 +34,4 @@ Now that we evaluated the performance on a relatively small data set, the next l
 
 We want to project how much storage and memory that would be required if we increase the sample size 10-fold, 100-fold, 1000-fold, and even 10000-fold.  From this, we can extrapolate expected costs as sample sizes increase.  Please keep this in mind when you design your solutions! Importantly, these data sizes may not be capped in reality, but they will serve as a proxy.
 
-### Put these metrics in your README.md
+#### Put these metrics in your README.md
