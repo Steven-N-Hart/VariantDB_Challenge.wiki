@@ -31,4 +31,4 @@ Now that we evaluated the performance on a relatively small data set, the next l
 
 > Given your schema design, how much total space and memory does it currently use?
 
-We want to project how much storage and memory that would be required if we increase the sample size 10-fold, 100-fold, and 1000-fold.  From this, we can extrapolate expected costs as sample sizes increase.  Please keep this in mind when you design your solutions!
+We want to project how much storage and memory that would be required if we increase the sample size 10-fold, 100-fold, 1000-fold, and even 10000-fold.  From this, we can extrapolate expected costs as sample sizes increase.  Please keep this in mind when you design your solutions! Importantly, these data sizes may not be capped in reality, but they will serve as a proxy.
