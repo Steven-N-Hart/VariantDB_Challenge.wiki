@@ -6,7 +6,7 @@ In order to participate we do encourage some level of standardization to make th
 
 To make sure the comparisons are as fair as possible, all comparisons need to use the same dataset.  However, the way in which it was used can be in whatever structure you find works best.  In this challenge, we will be using a publicly available dataset: the [1000 Genomes](ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/release/20130502/).  These files can be parsed and transformed into any format necessary for your database schema.  All data must be loaded into your database, so no pre-filtering!
 
-***Special Note***: the AD field in the VCF file will need to be parsed in one of the challenges, so make sure you any attention to that!  See more details about each challenge on the [Home page](https://github.com/Steven-N-Hart/VariantDB_Challenge/wiki).
+***Special Note***: the AD field in the VCF file will need to be parsed in one of the challenges, so make sure you pay attention to that!  See more details about each challenge on the [Home page](https://github.com/Steven-N-Hart/VariantDB_Challenge/wiki).
 
 ## *Directory structure*
 - **_Database Name_**
