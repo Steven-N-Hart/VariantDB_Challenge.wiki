@@ -5,4 +5,4 @@ It is important to de-couple variant annotations from the samples they were foun
 
 * _**Scale matters**_
 
-We have previously examined document stores that have the annotation stored once, with n array of sample-level data embedded as sub-documents.  We found this strategy maxes out when you approach 100,000 samples.  We define 'maxing out' as hitting the 16MB document size limit in MongoDB.
+We have previously examined document stores that have the annotation stored once, with an array of sample-level data embedded as sub-documents.  We found this strategy maxes out when you approach 100,000 samples.  We define 'maxing out' as hitting the 16MB document size limit in MongoDB.
