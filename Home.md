@@ -4,6 +4,7 @@ Thank you for your interest in this project! This is how we think this project w
 Before you begin, please ensure you have read the [Rules document](https://github.com/Steven-N-Hart/VariantDB_Challenge/wiki/Rules).
 ## Challenge #1. The multiple source integration problem
 The crux of this problem is that multiple pieces of metadata are often required to interpret the genomic data.  In database-speak, this is the equivalent of using `JOINS` across multiple data sets.  Using `JOINS` is a critical element, since it it unfeasible to replicate all the data into the same collection/table due to the large sizes and amounts of data that is required.  This challenge is to figure out the most efficient query structure and data storage architecture to address the computationally expensive `JOIN` problem in the context of biological discovery.
+Variant Call Format [VCF](https://samtools.github.io/hts-specs/VCFv4.2.pdf) files are the most coo on
 
 ### Process
 1.  Download the [sample file](https://s3-us-west-2.amazonaws.com/mayo-bic-tools/variant_miner/vcfs/1KG.chr22.anno.infocol.vcf.gz). It consists of 348,110 different variants from 629 samples, and several annotations in the INFO field.  For more information about this particular VCF, see our [VCF-Miner manuscript](http://bib.oxfordjournals.org/content/early/2015/07/23/bib.bbv051.full).  If you haven't seen a VCF file before, the specification can be found [here](https://samtools.github.io/hts-specs/VCFv4.2.pdf).  They are compressed, so you may  need to decompress them before beginning (e.g. `bgzip -dc` or `zcat`).
@@ -32,6 +33,6 @@ Now that we evaluated the performance on a relatively small data set, the next l
 
 > Given your schema design, how much total space and memory does it currently use?
 
-We want to project how much storage and memory that would be required if we increase the sample size 10-fold, 100-fold, 1000-fold, and even 10000-fold.  From this, we can extrapolate expected costs as sample sizes increase.  Please keep this in mind when you design your solutions! Importantly, these data sizes may not be capped in reality, but they will serve as a proxy.
+We want to project how much storage and memory that would be required if we increase the sample size 100-fold, 1000-fold, and even 10000-fold.  From this, we can extrapolate expected costs as sample sizes increase.  Please keep this in mind when you design your solutions! Importantly, these data sizes may not be capped in reality, but they will serve as a proxy.
 
 #### Put these metrics in your README.md
