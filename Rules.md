@@ -24,7 +24,7 @@ To make sure the comparisons are as fair as possible, all comparisons need to us
 
 ## *Completeness*
 
-All challenges must be addressed.  It would be very simple to devise a solution that works for this particular use case.  That's not what this challenge is designed to address.  Instead, the goal is to identify an appropriate, scalable, and financially feasible to the genomics Big Data problem.
+All challenges must be addressed.  It would be very simple to devise a solution that works for a particular use case.  That's not what this challenge is designed to address.  Instead, the goal is to identify an appropriate, scalable, and financially feasible solution to the genomics Big Data problem.
 
 
 # [Let's Get Started](https://github.com/Steven-N-Hart/VariantDB_Challenge/wiki).
