@@ -27,7 +27,7 @@ Variant Call Format [VCF](https://samtools.github.io/hts-specs/VCFv4.2.pdf) file
 
 ### Additional Notes
 * Don't commit the data files, we don't want to blow up GitHub. :smiling_imp: 
-* Don't just think about this single challenge question when you design your solution.  Part of the difficulty in building this type of system is that you don't know what all the use cases/queries are _a priori_.  For example, other VCF have different data elements in their INFO fields.  Data will be continuously growing on a weekly basis.
+* Don't just think about this single challenge question when you design your solution.  Part of the difficulty in building this type of system is that you don't know what all the use cases/queries are _a priori_.  As mentioned previously, other VCF files may have different data elements in their INFO fields but still need to be merged.  New data will be generated on a weekly basis.
 
 ## Challenge #2. The cost projection problem.
 Now that we evaluated the performance on a relatively small data set, the next logical question is to project the cost of such database design.  For example, it may be possible to have a very fast solution on this limited dataset but would not be sustainable for larger projects.  These 2500 samples are only a drop in the bucket in the grand scheme of genomics.  Therefore, this next challenge is of utmost practical importance.  
