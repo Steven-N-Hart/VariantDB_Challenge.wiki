@@ -30,10 +30,12 @@ Variant Call Format [VCF](https://samtools.github.io/hts-specs/VCFv4.2.pdf) file
 * Don't just think about this single challenge question when you design your solution.  Part of the difficulty in building this type of system is that you don't know what all the use cases/queries are _a priori_.  As mentioned previously, other VCF files may have different data elements in their INFO fields but still need to be merged.  New data will be generated on a weekly basis.
 
 ## Challenge #2. The cost projection problem.
-Now that we evaluated the performance on a relatively small data set, the next logical question is to project the cost of such database design.  For example, it may be possible to have a very fast solution on this limited dataset but would not be sustainable for larger projects.  These 2500 samples are only a drop in the bucket in the grand scheme of genomics.  Therefore, this next challenge is of utmost practical importance.  
+Now that we evaluated the performance on a relatively small data set, the next logical question is to project the cost of such database design. These few samples are only a drop in the bucket in the grand scheme of genomics.  Therefore, this next challenge is of utmost practical importance.  
 
-> Given your schema design, how much total space and memory does it currently use?
+> Given your schema design, how much total space and memory does it currently use?  In other words, how much would it cost to establish this infrastructure in order to reach 1 second query response times.
 
-We want to project how much storage and memory that would be required if we increase the sample size 100-fold, 1000-fold, and even 10000-fold.  From this, we can extrapolate expected costs as sample sizes increase.  Please keep this in mind when you design your solutions! Importantly, these data sizes may not be capped in reality, but they will serve as a proxy.
+We want to project how much storage and memory that would be required if we increase the sample size.  A proper benchmark should be based on the expected size of the [100000 Genomes Project](http://www.genomicsengland.co.uk/).  From this, we can extrapolate expected costs as sample sizes increase. 
+
+#####Please keep scale in mind when you design your solutions! 
 
 #### Put all these metrics in your README.md
