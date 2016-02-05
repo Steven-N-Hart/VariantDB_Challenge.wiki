@@ -34,7 +34,7 @@ Now that we evaluated the performance on a relatively small data set, the next l
 
 > Given your schema design, how much total space and memory does it currently use?  In other words, how much would it cost to establish this infrastructure in order to reach 1 second query response times.
 
-We want to project how much storage and memory that would be required if we increase the sample size.  A proper benchmark should be based on the expected size of the [100000 Genomes Project](http://www.genomicsengland.co.uk/).  From this, we can extrapolate expected costs as sample sizes increase. Care to take a guess at the cluster specs needed to support just that 1 project?
+We want to project how much storage and memory that would be required if we increase the sample size.  A proper benchmark should be based on the expected size of the [100,000 Genomes Project](http://www.genomicsengland.co.uk/).  From this, we can extrapolate expected costs as sample sizes increase. Care to take a guess at the cluster specs needed to support just that 1 project? Assume 100,000 samples with 3 million variants each.
 
 #####Please keep scale in mind when you design your solutions! 
 
