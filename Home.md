@@ -29,7 +29,11 @@ Variant Call Format [VCF](https://samtools.github.io/hts-specs/VCFv4.2.pdf) file
 * Don't commit the data files, we don't want to blow up GitHub. :smiling_imp: 
 * Don't just think about this single challenge question when you design your solution.  Part of the difficulty in building this type of system is that you don't know what all the use cases/queries are _a priori_.  As mentioned previously, other VCF files may have different data elements in their INFO fields but still need to be merged.  New data will be generated on a weekly basis.
 
-## Challenge #2. The cost projection problem.
+
+## Challenge #2. The continuous integration problem.
+Now that you've loaded your database, an investigator wants you to add another dataset to your existing database. It sounds easy, until you learn that when you extract the number of heterozygous variants as in the previous challenge, you also need to provide a denominator for the number of variants that had data.  Why is this difficult?  Well, the VCF only contains information across a set of variants *if at least one* of those samples contains a variant.  However, in the new dataset, there are likely to be several variants that were not seen at all in your initial set.  So, by only loading new VCFs, you will never be able to discern if those previous samples were the same as reference, or if they were missing.  This is where the [gVCF](https://www.broadinstitute.org/gatk/guide/article?id=4017) comes in.  It proposes to solve this *N+1* problem - that is, if you keep everything in a separate file.  Therefore, this challenge is centered around leveraging the gVCF information and to structure it in such a way as to keep track of denominators as new data are added to the system.
+
+## Challenge #3. The cost projection problem.
 Now that we evaluated the performance on a relatively small data set, the next logical question is to project the cost of such database design. These few samples are only a drop in the bucket in the grand scheme of genomics.  Therefore, this next challenge is of utmost practical importance.  
 
 > Given your schema design, how much total space and memory does it currently use?  In other words, how much would it cost to establish this infrastructure in order to reach 1 second query response times.
