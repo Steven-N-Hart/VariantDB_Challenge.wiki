@@ -33,6 +33,10 @@ Variant Call Format [VCF](https://samtools.github.io/hts-specs/VCFv4.2.pdf) file
 ## Challenge #2. The continuous integration problem.
 Now that you've loaded your database, an investigator wants you to add another dataset to your existing database. It sounds easy, until you learn that when you extract the number of heterozygous variants as in the previous challenge, you also need to provide a denominator for the number of variants that had data.  Why is this difficult?  Well, the VCF only contains information across a set of variants *if at least one* of those samples contains a variant.  However, in the new dataset, there are likely to be several variants that were not seen at all in your initial set.  So, by only loading new VCFs, you will never be able to discern if those previous samples were the same as reference, or if they were missing.  This is where the [gVCF](https://www.broadinstitute.org/gatk/guide/article?id=4017) comes in.  It proposes to solve this *N+1* problem - that is, if you keep everything in a separate file.  Therefore, this challenge is centered around leveraging the gVCF information and to structure it in such a way as to keep track of denominators as new data are added to the system.
 
+> The challenge would be to load gVCF files one at a time.  Then, extract all the variants that are homozygous alternate (GT=1/1) in NA12878, but homozygous reference in the other two samples.
+
+Why does this seem so hard?  Because you aren't necessarily looking for a GT that is `0/0` for that position in another sample.  In fact, if the variant isn't found in sample2, or sample3, you probably won't find it unless you parse the gVCF correctly.  Importantly, the regions are not fixed - they can be different for every sample.   Another important note is that Genotype Qualities less than 20 are generally deemed as uninformative, so those types of variants can be omitted.
+
 ### Process
 1.  Download the sample gvcf files (link coming soon)
 2.  Load samples in this order: NA12878, NA12891, NA12892
