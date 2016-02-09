@@ -2,6 +2,7 @@
 
 Thank you for your interest in this project! This is how we think this project will work.
 Before you begin, please ensure you have read the [Rules document](https://github.com/Steven-N-Hart/VariantDB_Challenge/wiki/Rules).
+
 ## Challenge #1. The multiple source integration problem
 The crux of this problem is that multiple pieces of metadata are often required to interpret the genomic data.  In database-speak, this is the equivalent of using `JOINS` across multiple data sets.  Using `JOINS` is a critical element, since it it unfeasible to replicate all the data into the same collection/table due to the large sizes and amounts of data that is required.  This challenge is to figure out the most efficient query structure and data storage architecture to address the computationally expensive `JOIN` problem in the context of biological discovery.
 
@@ -33,15 +34,18 @@ Variant Call Format [VCF](https://samtools.github.io/hts-specs/VCFv4.2.pdf) file
 ## Challenge #2. The continuous integration problem.
 Now that you've loaded your database, an investigator wants you to add another dataset to your existing database. It sounds easy, until you learn that when you extract the number of heterozygous variants as in the previous challenge, you also need to provide a denominator for the number of variants that had data.  Why is this difficult?  Well, the VCF only contains information across a set of variants *if at least one* of those samples contains a variant.  However, in the new dataset, there are likely to be several variants that were not seen at all in your initial set.  So, by only loading new VCFs, you will never be able to discern if those previous samples were the same as reference, or if they were missing.  This is where the [gVCF](https://www.broadinstitute.org/gatk/guide/article?id=4017) comes in.  It proposes to solve this *N+1* problem - that is, if you keep everything in a separate file.  Therefore, this challenge is centered around leveraging the gVCF information and to structure it in such a way as to keep track of denominators as new data are added to the system.
 
-> The challenge would be to load gVCF files one at a time.  Then, extract all the variants that are homozygous alternate (GT=1/1) in NA12878, but homozygous reference in the other two samples.
+> The challenge would be to load gVCF files one at a time.  Then, extract all the variants that are homozygous alternate (GT=1/1) in NA12878, but homozygous reference (not missing or low quality) in the other two samples.
 
-Why does this seem so hard?  Because you aren't necessarily looking for a GT that is `0/0` for that position in another sample.  In fact, if the variant isn't found in sample2, or sample3, you probably won't find it unless you parse the gVCF correctly.  Importantly, the regions are not fixed - they can be different for every sample.   Another important note is that Genotype Qualities less than 20 are generally deemed as uninformative, so those types of variants can be omitted.
+Why does this seem so hard?  Because you aren't necessarily looking for a GT that is `0/0` for that position in another sample.  In fact, if the variant isn't found in sample2, or sample3, you probably won't find it unless you parse the gVCF correctly.  
 
 ### Process
 1.  Download the sample gvcf files (link coming soon)
 2.  Load samples in this order: NA12878, NA12891, NA12892
 3.  Count the number of variants that are homozygous alternate in NA12878 that are homozygous reference in NA12891 & NA12892
 
+### Additional Notes
+* The regions are not fixed - they can be different for every sample.  
+* Genotype Qualities less than 20 are generally deemed as uninformative, so those types of variants can be omitted.
 
 ## Challenge #3. The cost projection problem.
 Now that we evaluated the performance on a relatively small data set, the next logical question is to project the cost of such database design. These few samples are only a drop in the bucket in the grand scheme of genomics.  Therefore, this next challenge is of utmost practical importance.  
@@ -50,6 +54,6 @@ Now that we evaluated the performance on a relatively small data set, the next l
 
 We want to project how much storage and memory that would be required if we increase the sample size.  A proper benchmark should be based on the expected size of the [100,000 Genomes Project](http://www.genomicsengland.co.uk/).  From this, we can extrapolate expected costs as sample sizes increase. Care to take a guess at the cluster specs needed to support just that 1 project? Assume 100,000 samples with 3 million variants each.
 
-#####Please keep scale in mind when you design your solutions! 
+##### Please keep scale in mind when you design your solutions! 
 
 #### Put all these metrics in your README.md
