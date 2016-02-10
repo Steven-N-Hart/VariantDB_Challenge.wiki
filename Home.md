@@ -36,7 +36,7 @@ Now that you've loaded your database, an investigator wants you to add another d
 
 > The challenge would be to load gVCF files one at a time.  Then, extract all the variants *in VCF Format* that are homozygous alternate (GT=1/1) in NA12878, but homozygous reference (not missing or low quality) in the other two samples.
 
-Why does this seem so hard?  Because you aren't necessarily looking for a GT that is `0/0` for that position in another sample.  In fact, if the variant isn't found in NA12891 or NA12892, you probably won't find it unless you parse the gVCF correctly.  
+Why does this seem so hard?  Because you aren't necessarily looking for a GT that is `0/0` for that position in another sample.  In fact, if the variant isn't found in NA12891 or NA12892, you probably won't find it unless you parse the gVCF correctly.  What's worse is scale.  gVCF files are MUCH larger than regular VCF files.
 
 ### Process
 1.  Download the sample gvcf files (link coming soon)
