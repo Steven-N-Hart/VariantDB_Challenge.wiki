@@ -42,7 +42,7 @@ Why does this seem so hard?  Because you aren't necessarily looking for a GT tha
 1.  Download the sample gvcf files [NA12878](http://bioinformaticstools.mayo.edu/research/wp-content/plugins/download.php?url=https://s3-us-west-2.amazonaws.com/mayo-bic-tools/variant_miner/gvcfs/NA12878.chr22.g.vcf.gz), [NA12891](http://bioinformaticstools.mayo.edu/research/wp-content/plugins/download.php?url=https://s3-us-west-2.amazonaws.com/mayo-bic-tools/variant_miner/gvcfs/NA12891.chr22.g.vcf.gz), and [NA12892](http://bioinformaticstools.mayo.edu/research/wp-content/plugins/download.php?url=https://s3-us-west-2.amazonaws.com/mayo-bic-tools/variant_miner/gvcfs/NA12892.chr22.g.vcf.gz)
 2.  Parse the gVCF into a format suitable for your database design
 3.  Load samples in this order: NA12878, NA12891, NA12892
-4.  Return the variants that are homozygous alternate in NA12878 but are homozygous reference in NA12891 & NA12892
+4.  Return the variants in VCF format that are homozygous alternate in NA12878 but are homozygous reference in NA12891 & NA12892
 
 ### Additional Notes
 * The regions are not fixed - they can be different for every sample.  
