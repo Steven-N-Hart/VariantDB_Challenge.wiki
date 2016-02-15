@@ -27,5 +27,5 @@ Therefore, the number of terabytes required for a VCF file containing 100,000 wh
 ![equation](http://www.sciweavers.org/tex2img.php?eq=%20%5Cfrac%7B%28NS%2BR%29%28n%2BvN%29%7D%7B1e12%7D%20%3D%20%20%5Cfrac%7B%281e%5E%7B5%7D%20%2A60%29%283.2e%5E%7B6%7D%2B1e%5E%7B5%7D%2A1e%5E%7B5%7D%29%7D%7B1e12%7D%20%3D%2060%2C000%20TB&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0
 )
 
-
-
+* This represents a worst case-scenario in which there is no missing data and there are always 100,000 new variants per sample.  However, this is just a guess, so I've also included some examples of what the sizes could be given different assumptions.
+![Example Permutations](http://steven-n-hart.github.io/VariantDB_Challenge/images/Permutations.svg)
