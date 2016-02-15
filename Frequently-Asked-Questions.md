@@ -14,3 +14,18 @@
 ##4. Where can I find some Big Data on the web to do more robust testing?
  - Bigger VCF files are common.  [Here](ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/release/20130502/) is where you can get the 1000 Genomes data.
  - As for gVCFs, I have no idea.  If someone can point me in the right direction, I will add a link.
+
+##5. How do I estimate the file size for very large numbers of samples?
+Here are some general assumptions for how to calculate the size of input files.
+ * Each Row (R) of a VCF files (excluding the Sample & format data ) is about 237 Bytes
+ * Each SampleFormat (S) is expected to be a max of 60 Bytes
+ * There are approximately 100,000 new variant rows per sample (v)
+ * There is an initial overhead of 3.2M variants found in the first sample loaded in the db (n)
+ * There are 1e12 Bytes in a TB
+
+Therefore, the number of terabytes required for a VCF file containing 100,000 whole genomes would be approximately:
+![equation](http://www.sciweavers.org/tex2img.php?eq=%20%5Cfrac%7B%28NS%2BR%29%28n%2BvN%29%7D%7B1e12%7D%20%3D%20%20%5Cfrac%7B%281e%5E%7B5%7D%20%2A60%29%283.2e%5E%7B6%7D%2B1e%5E%7B5%7D%2A1e%5E%7B5%7D%29%7D%7B1e12%7D%20%3D%2060%2C000%20TB&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0
+)
+
+
+
