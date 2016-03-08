@@ -8,6 +8,9 @@
     - 112 GB RAM
     - 1.5 TB disk
 
+> If your configuration specs aren't suited for this that's ok too.  Just tell us what you want the configuration to be and we will test it
+
+
 ###3. Why do you keep saying Big Data when all these test files are small?
  - The goal is to have your work out the conditions on a small test set, and then we will run them on much larger datasets.
 
