@@ -16,7 +16,9 @@ To make sure the comparisons are as fair as possible, all comparisons need to us
     - _SCHEMAs.md_
       - This document should contain an example entry for each document or table in your database, so that users can easily understand your design at a glance.
     - _**scripts/**_
-      - All scripts used from the initial `curl` or `wget` calls to database import and query will go here.  This is important because all challenges will be replicated on an identical piece of hardware to they can be systematically compared.  This is how we ensure results aren't better just because someone had a bigger, faster computer. **Note: :whale: [Docker](https://www.docker.com/) containers are extremely helpful here!**
+      - All scripts used from the initial `curl` or `wget` calls to database import and query will go here.
+
+**Note: :whale: [Docker](https://www.docker.com/) containers are extremely helpful here to avoid assumptions about dependencies and ensures the toolkit will work in other people's hands!**
 
 ## *Transparency*
 
