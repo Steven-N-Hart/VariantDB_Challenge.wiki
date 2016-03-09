@@ -66,3 +66,5 @@ We want to project how much storage and memory that would be required if we incr
 ------------ |:-------------:|:------------:|:-------------:|:------------:|:-------------:
  SQLite | ? | | | | 
  ArrangoDB | StevenNHart | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
+ MongoDB | StevenNHart | :white_check_mark: |  | | 
+ MySQL | raymond301 | :white_check_mark: |  | | 
