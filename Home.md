@@ -59,3 +59,9 @@ We want to project how much storage and memory that would be required if we incr
 ##### Please keep scale in mind when you design your solutions! 
 
 #### Put all these metrics in your README.md
+
+
+## Current Progress
+| Technology | Submitter | Schema | Import | Query | Cost Projection |
+| SQLite | ? | | | | |
+| ArrangoDB | StevenNHart | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
