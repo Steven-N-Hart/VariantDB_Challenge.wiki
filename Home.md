@@ -58,8 +58,6 @@ We want to project how much storage and memory that would be required if we incr
 
 ##### Please keep scale in mind when you design your solutions! 
 
-#### Put all these metrics in your README.md
-
 
 ## Current Progress
  Technology | Submitter | Schema | Import | Query | Cost Projection 
@@ -68,3 +66,6 @@ We want to project how much storage and memory that would be required if we incr
  ArrangoDB | StevenNHart | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
  MongoDB | StevenNHart | :white_check_mark: |  | | 
  MySQL | raymond301 | :white_check_mark: |  | | 
+
+
+#### Put all these metrics in your README.md
