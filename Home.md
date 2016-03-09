@@ -63,6 +63,6 @@ We want to project how much storage and memory that would be required if we incr
 
 ## Current Progress
  Technology | Submitter | Schema | Import | Query | Cost Projection 
------------- | ------------- | ------------ | ------------- |------------ | -------------
+------------ |:-------------:|:------------:|:-------------:|:------------:|:-------------:
  SQLite | ? | | | | 
  ArrangoDB | StevenNHart | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
