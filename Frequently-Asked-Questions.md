@@ -22,7 +22,7 @@
 Here are some general assumptions for how to calculate the size of input files.
  * Each Row (R) of a VCF files (excluding the Sample & format data ) is about 237 Bytes
  * Each SampleFormat (S) is expected to be a max of 60 Bytes
- * There are approximately 100,000 new variant rows per sample (v)
+ * There are approximately [100,000](http://www.nature.com/ncomms/2015/150821/ncomms9018/fig_tab/ncomms9018_T1.html) new variant rows per sample (v)
  * There is an initial overhead of 3.2M variants found in the first sample loaded in the db (n)
  * There are 1e12 Bytes in a TB
 
