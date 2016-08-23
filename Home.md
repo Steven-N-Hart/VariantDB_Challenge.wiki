@@ -18,7 +18,8 @@ Variant Call Format [VCF](https://samtools.github.io/hts-specs/VCFv4.2.pdf) file
 5.  Import files into database
 6.  Perform the following query:
   - find all the heterozygous variants (`GT=0/1`) in the VCF where
-  - the alternate allele depth (the 2nd number in `AD` field) > 30 and 
+  - the total depth (the sum of `AD` field - or `DP` if exists) > 30 and
+  - the alternate allele depth (the 2nd number in `AD` field) > 10 and 
   - the genotype quality (`GQ`) is > than 30 and 
   - the `ExAC.Info.AF` annotation value is < `0.1` or not labeled at all and
   - `SAVANT_IMPACT=HIGH` _**or**_ `SAVANT_IMPACT=MODERATE` but
